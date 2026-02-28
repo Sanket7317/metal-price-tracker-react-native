@@ -1,50 +1,97 @@
-# Welcome to your Expo app 👋
+# Metal Price Tracker (React Native)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A React Native application built using Expo Router as part of a frontend assignment.  
+The app simulates live metal price tracking with independent loading states and navigation.
 
-## Get started
+---
 
-1. Install dependencies
+## 🚀 Features
 
-   ```bash
-   npm install
-   ```
+- Displays simulated live prices for:
+  - Gold
+  - Silver
+  - Platinum
+  - Palladium
 
-2. Start the app
+- Independent loading state for each metal
+- Error handling per tile
+- Refresh All functionality
+- Details screen with:
+  - Current price
+  - Previous open
+  - Previous close
+  - Timestamp
+- Clean UI with structured component logic
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## 🛠 Tech Stack
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- React Native
+- Expo
+- Expo Router (Navigation)
+- TypeScript
+- Async handling using Promises (Mock API Simulation)
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## 📂 Project Structure
 
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+MetalPriceApp/
+├── app/
+│   ├── _layout.tsx
+│   ├── (tabs)/
+│   │   ├── _layout.tsx
+│   │   ├── details.tsx
+│   │   └── index.tsx
+│   └── details.tsx
+├── assets/
+│   └── images/
+├── components/
+│   ├── external-link.tsx
+│   ├── haptic-tab.tsx
+│   ├── hello-wave.tsx
+│   ├── parallax-scroll-view.tsx
+│   ├── themed-text.tsx
+│   ├── themed-view.tsx
+│   └── ui/
+│       ├── collapsible.tsx
+│       ├── icon-symbol.ios.tsx
+│       └── icon-symbol.tsx
+├── constants/
+│   └── theme.ts
+├── hooks/
+│   ├── use-color-scheme.ts
+│   ├── use-color-scheme.web.ts
+│   └── use-theme-color.ts
+├── scripts/
+│   └── reset-project.js
+├── app.json
+├── eslint.config.js
+├── expo-env.d.ts
+├── package.json
+├── README.md
+└── tsconfig.json
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## 🔄 API Handling
 
-To learn more about developing your project with Expo, look at the following resources:
+Currently, the application uses a simulated asynchronous API using Promises with random delay and error simulation.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+The fetch logic can be easily extended to integrate a real API such as:
 
-## Join the community
+- goldapi.io
+- Any custom backend using fetch/axios
 
-Join our community of developers creating universal apps.
+---
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 📦 How to Run
+
+```bash
+npm install
+npm start
+Then scan the QR code using Expo Go or run in web/emulator.
+```
